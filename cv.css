@@ -1,0 +1,21 @@
+:root{--paper:#f4f1e9;--ink:#243c35;--line:#cbd0c4;--muted:#626e64;--accent:#dbe67b}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 Arial,sans-serif}
+h1,h2,h3,h4{font-family:Georgia,serif;color:var(--ink);letter-spacing:-1px}
+a{color:inherit;text-underline-offset:3px}
+header{display:flex;align-items:center;justify-content:space-between;padding:28px 0;border-bottom:1px solid var(--line)}
+.brand{font-family:Georgia,serif;font-size:23px;text-decoration:none}
+nav{display:flex;gap:26px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:13px}
+main,main.content{max-width:1260px;margin:auto;padding:0 6%}
+.quarto-title{border-bottom:1px solid var(--line);padding:40px 0 30px;margin-bottom:30px}
+.quarto-title h1{font-size:clamp(40px,5vw,64px);letter-spacing:-2px;margin-bottom:10px}
+.quarto-title .quarto-title-meta{color:var(--muted);font-size:13px}
+table{border-collapse:collapse;width:100%;margin:18px 0}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;font-size:14px;text-align:left}
+thead th{background:#e5e9d7}
+blockquote{border-left:3px solid var(--accent);margin-left:0;padding-left:16px;color:var(--muted)}
+code{background:#e9e6dc;padding:1px 5px;font-size:13px}
+nav#TOC,div#TOC{border:1px solid var(--line);background:#e9e6dc;padding:16px 20px;font-size:13px;margin-bottom:30px}
+nav#TOC .nav-link,div#TOC a{text-decoration:none}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:20px 0;font-size:12px;color:var(--muted)}
+@media(max-width:760px){header{align-items:flex-start;flex-direction:column;gap:12px}nav{gap:13px}}

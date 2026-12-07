@@ -8,6 +8,8 @@ format:
   html:
     toc: true
     toc-depth: 2
+    css: cv.css
+    include-before-body: cv-header.html
 ---
 
 # Kurzprofil
