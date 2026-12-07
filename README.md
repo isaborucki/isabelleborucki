@@ -14,7 +14,8 @@ The workflow uses GitHub's built-in token. No personal access token, npm depende
 ## Edit the website
 
 - `index.html`: profile, research narrative, teaching, navigation, and links.
-- `content.json`: project cards, method tags, and publication metadata.
+- `content.json`: project cards, method tags, publication metadata, plus `speeches` and `outreach` lists rendered as event rows.
+- `index.html` sections `#speeches` and `#outreach` are populated from those two `content.json` arrays by `app.js`.
 - `styles.css`: visual design and responsive layout.
 - `app.js`: accessible project filters, publication search, year filter, and show-all control.
 - `portrait.jpg`: portrait recovered from the owner's archived website. Credit: Bea Roth Photography. Photographer credit is retained on the site; no new license is asserted.

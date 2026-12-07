@@ -369,7 +369,6 @@
     }
   ],
   "sources": {
-    "archive": "https://web.archive.org/web/20250315032643/https://isabelleborucki.de/",
     "orcid": "https://orcid.org/0000-0003-2076-4975",
     "updated": "2026-10-31",
     "projects": [
@@ -377,5 +376,59 @@
       "https://hessenmonitor.github.io/",
       "https://www.demoreg.de/"
     ]
-  }
+  },
+  "speeches": [
+    {
+      "title": "Cyber Parties in Digital Transformation",
+      "venue": "Internationaler DIPART-Workshop, University of Duisburg-Essen",
+      "year": "2019"
+    },
+    {
+      "title": "Netzwerkparteien in einer vernetzten Welt?",
+      "venue": "DIPART-Auftaktworkshop, University of Duisburg-Essen",
+      "year": "2018"
+    },
+    {
+      "title": "Die digitalisierte Demokratie",
+      "venue": "Workshops, Panels und Tagungen in ECPR-/DVPW-Kontexten",
+      "year": ""
+    },
+    {
+      "title": "Digital-Gesellschaft-Workshops und DIPART-Abschlussformate",
+      "venue": "University of Duisburg-Essen",
+      "year": "2022"
+    },
+    {
+      "title": "Bookmaking-Workshops: Internet und Staat, Demokratietheorie in der Frühdigitalisierung",
+      "venue": "Interdisziplinäre Autorenworkshops",
+      "year": ""
+    }
+  ],
+  "outreach": [
+    {
+      "title": "Hessen-Monitor: Sprecherinnenrolle, Pressekonferenzen und öffentliche Ergebnispräsentationen",
+      "type": "Projektkommunikation & Transfer",
+      "url": "https://hessenmonitor.github.io/"
+    },
+    {
+      "title": "Medienauftritte und Expertinnenbeiträge in TV, Radio, Print und Online",
+      "type": "Medien",
+      "description": "u.a. Phoenix, ZDF, WDR, ARD, HR, Deutschlandfunk, Süddeutsche Zeitung, FAZ, Financial Times, WAZ/NRZ, Rheinische Post, Oberhessische Presse sowie Podcasts"
+    },
+    {
+      "title": "Beiträge für die Bundeszentrale für politische Bildung",
+      "type": "Politische Bildung",
+      "description": "u.a. zu Digitalisierung im Bundestagswahlkampf und US-Präsidentschaftswahlen"
+    },
+    {
+      "title": "Transferpublikationen und Debattenbeiträge",
+      "type": "Transfer",
+      "description": "regierungsforschung.de, Politikum, Friedrich-Ebert-Stiftung, Das Parlament und weitere nicht-akademische Formate"
+    },
+    {
+      "title": "DemoReg: Demokratische Regression und Zivilgesellschaft in Hessen",
+      "type": "Forschungsnetzwerk",
+      "url": "https://www.demoreg.de/"
+    }
+  ]
 }
