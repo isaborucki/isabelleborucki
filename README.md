@@ -7,9 +7,7 @@ A responsive, buildless personal academic website prepared for `isaborucki/isabe
 1. Upload the contents of this folder to the repository's `main` branch, keeping `.github/workflows/pages.yml` and `.nojekyll` (hidden files).
 2. In the repository, open **Settings → Pages → Build and deployment → Source**, and select **GitHub Actions**.
 3. Open **Actions → Deploy research profile → Run workflow**, or push a change to `main`.
-4. The workflow publishes the site at the URL reported in its deployment environment. The expected project URL is `https://isaborucki.github.io/isabelleborucki/`; this package alone does not enable hosting.
-
-The workflow uses GitHub's built-in token. No personal access token, npm dependencies, or build step is needed. It deploys only the `public/` directory it assembles from the explicit website files.
+4. The workflow publishes the site at the URL reported in its deployment environment. The expected project URL is `https://isaborucki.github.io/isabelleborucki/`.
 
 ## Edit the website
 
