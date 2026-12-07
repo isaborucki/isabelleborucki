@@ -25,7 +25,7 @@ jobs:
         run: |
           mkdir public
           cp index.html styles.css app.js content.json portrait.jpg cv.html .nojekyll public/
-          cp -R Borucki_CV_akademisch_files public/
+          cp -R CV_Borucki_files public/
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
