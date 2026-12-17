@@ -2,7 +2,7 @@
   "name": "Prof. Dr. Isabelle Borucki",
   "role": "Political science · Philipps-University Marburg",
   "intro": "I study how digital technologies transform political organisations – parties, governments, and civil society – and who gains or loses access to democracy in the process.",
-  "about": "Prof. Dr. Isabelle Borucki is Professor of Political Methodology and Democracy in Digital Transformation at Philipps-University Marburg. Her research builds its own data foundations: a panel of 27,000+ party members in four parties.",
+  "about": "Prof. Dr. Isabelle Borucki is Professor of Political Methodology and Democracy in Digital Transformation at Philipps-University Marburg. Her research builds its own data foundations: a panel of 27,000+ party members in four parties, a Hessian survey (Hessenmonitor) and several social media datasets.",
   "methods": [
     "Text & content analysis",
     "Social network analysis",
@@ -30,7 +30,7 @@
     {
       "title": "DemoReg",
       "type": "Research",
-      "description": "An interdisciplinary research network investigating democratic regression and connecting democracy research with civil society in Hessen.",
+      "description": "An interdisciplinary research project investigating democratic regression and connecting democracy research with civil society in Hessen.",
       "url": "https://www.demoreg.de/",
       "label": "Explore DemoReg ↗",
       "status": "Current research project"
@@ -377,33 +377,6 @@
       "https://www.demoreg.de/"
     ]
   },
-  "speeches": [
-    {
-      "title": "Cyber Parties in Digital Transformation",
-      "venue": "International DIPART workshop, University of Duisburg-Essen",
-      "year": "2019"
-    },
-    {
-      "title": "Network parties in a networked world?",
-      "venue": "DIPART kick-off workshop, University of Duisburg-Essen",
-      "year": "2018"
-    },
-    {
-      "title": "The digitalised democracy",
-      "venue": "Workshops, panels and conferences in ECPR/DVPW contexts",
-      "year": ""
-    },
-    {
-      "title": "Digital Society workshops and DIPART closing formats",
-      "venue": "University of Duisburg-Essen",
-      "year": "2022"
-    },
-    {
-      "title": "Bookmaking workshops: Internet and the State, Democracy Theory in the Early Digital Age",
-      "venue": "Interdisciplinary author workshops",
-      "year": ""
-    }
-  ],
   "outreach": [
     {
       "title": "Hessen-Monitor: spokesperson role, press conferences and public presentation of results",
@@ -441,7 +414,7 @@
       "label": "connected in COST Action RELINK2 (member, former WG2 lead)"
     },
     {
-      "value": "€2.8m",
+      "value": "€3.1m",
       "label": "DemoReg network funding (WP 2.1: lead)"
     },
     {
