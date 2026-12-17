@@ -1,8 +1,8 @@
 {
   "name": "Prof. Dr. Isabelle Borucki",
   "role": "Political science · Philipps-University Marburg",
-  "intro": "I study how digital transformation reshapes democracy, political parties, and the ways we participate.",
-  "about": "I am Professor for Methodology and Democracy in Digital Transformation at Philipps-University Marburg. My research connects political organizations and comparative politics with digitalization, political communication, and methodological integration.",
+  "intro": "Ich erforsche, wie digitale Technologien Parteien, Regierungen und zivilgesellschaftliche Organisationen verändern – und wer dadurch Zugang zur Demokratie erhält und wer nicht.",
+  "about": "Prof. Dr. Isabelle Borucki ist Professorin für politikwissenschaftliche Methoden und Demokratie im digitalen Wandel an der Philipps-Universität Marburg und Kernprofessorin des Marburg Center for Digital Culture and Infrastructure (MCDCI). Ihre Forschung fragt, wie digitale Technologien die Beziehung zwischen Bürgerinnen, Parteien und staatlichen Institutionen neu ordnen – und baut selbst die Datengrundlagen auf: ein Panel mit über 27.000 Parteimitgliedern in vier Parteien.",
   "methods": [
     "Text & content analysis",
     "Social network analysis",
@@ -429,6 +429,28 @@
       "title": "DemoReg: Demokratische Regression und Zivilgesellschaft in Hessen",
       "type": "Forschungsnetzwerk",
       "url": "https://www.demoreg.de/"
+    }
+  ],
+  "stats": [
+    {
+      "value": "27.729",
+      "label": "Parteimitglieder im DIPART-Panel (vier Parteien, Ego-Netzwerkdaten)"
+    },
+    {
+      "value": "39 Länder",
+      "label": "vernetzt in der COST Action RELINK2 (WG2-Leitung)"
+    },
+    {
+      "value": "2,8 Mio. €",
+      "label": "Fördervolumen DemoReg-Verbund (AP 2.1: Leitung)"
+    },
+    {
+      "value": "280.000 €",
+      "label": "Co-Leitung Hessen-Monitor"
+    },
+    {
+      "value": "Editor-in-Chief",
+      "label": "European Journal of Political Research (2024–2030)"
     }
   ]
 }
