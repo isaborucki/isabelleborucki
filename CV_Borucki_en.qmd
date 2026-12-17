@@ -14,7 +14,7 @@ format:
 
 # Profile
 
-Prof. Dr. Isabelle Borucki is Professor of Political Methodology and Democracy in Digital Transformation at Philipps-University Marburg and a core professor at the Marburg Center for Digital Culture and Infrastructure (MCDCI). Her research combines party and organisational research, political communication, democracy research, digital methods, and the analysis of the digital transformation of political decision-making.
+Prof. Dr. Isabelle Borucki is Professor of Political Methodology and Democracy in Digital Transformation at Philipps-University Marburg and a core professor at the Marburg Center for Digital Culture and Infrastructure (MCDCI). Her research combines party and organisational research, political communication, democracy research, digital methods, and the analysis of the digital transformation of political decision-making. Specifically, her research focuses on digital democracy, party change, political communication, digital campaign regulation, e-voting, government communication and digital methods.
 
 **Current position:** Professor (W2), Institute of Political Science, Philipps-University Marburg  
 **ORCID:** 0000-0003-2076-4975  
@@ -25,7 +25,7 @@ Prof. Dr. Isabelle Borucki is Professor of Political Methodology and Democracy i
 | Period | Position |
 |----|----|
 | since 2022 | Professor of Political Methodology and Democracy in Digital Transformation (W2), Philipps-University Marburg; core professorship at MCDCI |
-| 2021-2022 | Interim professor, Chair of the Political System of the Federal Republic of Germany, University of Siegen |
+| 2021-2022 | Interim professor (W2), Chair of the Political System of the Federal Republic of Germany, University of Siegen |
 | 2018-2022 | Junior research group leader, DIPART - Digital Party Research, NRW School of Governance, University of Duisburg-Essen |
 | 2021 | Habilitation in Political Science, University of Duisburg-Essen; venia legendi in Political Science; habilitation thesis: *Parteiendemokratie im digitalen Zeitalter: Kommunikation - Partizipation - Organisation* |
 | 2014-2018 | Tenure-track academic councilor, University of Trier, Chair of Western Government: The Political System of Germany |
@@ -35,13 +35,7 @@ Prof. Dr. Isabelle Borucki is Professor of Political Methodology and Democracy i
 | 2008 | M.A., Political Science, Sociology and Philosophy, Julius-Maximilians-University of Würzburg |
 | 2008-2009 | Lecturer, Julius-Maximilians-University of Würzburg |
 
-# Publication profile
-
-16 journal articles, 1 monograph, 6 edited volumes, 26 book chapters, approx. 30 conference papers, 4 preregistrations and 2 datasets.
-
-Research focuses on digital democracy, party change, political communication, digital campaign regulation, e-voting, government communication and digital methods.
-
-## Selected publications
+# Selected publications
 
 - George, Marlon-Benedikt; Borcherding, Jan; Borucki, Isabelle (2026).
   Was ist Datenpolitik? Eine systematische Literaturrecherche.
@@ -132,6 +126,20 @@ Research focuses on digital democracy, party change, political communication, di
   digitales Substitut. *regierungsforschung.de*.
 - Borucki, Isabelle (2020). Häufig gestellte Fragen zur
   US-Präsidentschaftswahl 2020. Bundeszentrale für politische Bildung.
+  
+## Working papers 
+
+- Blätte, Andreas; Borucki, Isabelle; Rakers, Julia; Schüle, Dennis.
+  Heterogeneous voter preferences and fame avoidance behavior.
+  Explaining strategic issue (non-)emphasis on migration policy in
+  Germany 2015-2021.
+- Borucki, Isabelle; Blätte, Andreas. Gone Posts - Technological,
+  Methodological, and Ethical Challenges of Monitoring Political
+  Parties’ Disappearing Posts.
+- Fuhse, Jan; Borucki, Isabelle. Dirty Talks - negative campaigning on
+  Facebook.
+- Borucki, Isabelle; Dommett, Katharine; Fitzpatrick, Jasmin; Greffet,
+  Fabienne. The Digital Zeitgeist.
 
 # Third-party funding, projects and research networks
 
@@ -204,23 +212,11 @@ Research focuses on digital democracy, party change, political communication, di
 ## Doctoral theses and early-career researchers
 
 - Dr. Dennis Michels, completed: *Digital Change in the SPD*, supervision April 2018-January 2021.
-- Stine Ziegler, M.A., ongoing: digital transformation of parties and party membership.
+- Dr. Stine Ziegler, completed: *Digital transformation of parties and party membership.* supervision 2020-July 2026.
 - Yannick Diehl, B.A., ongoing: fast-track doctoral researcher at FB03; co-supervision with Içek Ajzen and Eldad Davidov.
-- Daniel Moosdorf, M.A., ongoing: political knowledge research / pension systems; second review with Bettina Westle.
+- Daniel Moosdorf, M.A., ongoing: political knowledge research / pension systems; co-supervision with Bettina Westle.
 - Joshua Helmer, M.A., ongoing: party systems under pressure and new cleavages; co-supervision with Simon Franzmann and Thorsten Thiel.
 
-
-## Final theses and project studies
-
-| Format | Number | Notes |
-|----|---:|----|
-| Bachelor theses | 64 | supervised at the Universities of Trier, Duisburg-Essen, Siegen and Marburg |
-| Master's / Magister theses | 32 | supervised at the Universities of Trier, Duisburg-Essen, Siegen and Marburg |
-| Project studies / group work | over 5 | incl. UPARt, CDU/right-wing populism, gender-equality paradox and civil disobedience / Last Generation |
-
-Figures include first and second supervisions/reviews.
-
-Teaching and supervision focus: political communication research, comparative party and government research, political sociology, participation research, research design, methods training and social network analysis.
 
 # Teaching
 
@@ -265,24 +261,3 @@ Over 58 courses in BA and MA programmes and teacher education, covering politica
 - Kick-off workshop *Network parties in a networked world?*, DIPART, 2018.
 - Bookmaking/author workshops on *Internet and the State*, *Democracy Theory in the Early Digital Age* and digital society closing volumes.
 
-
-## Working papers 
-
-- Blätte, Andreas; Borucki, Isabelle; Rakers, Julia; Schüle, Dennis.
-  Heterogeneous voter preferences and fame avoidance behavior.
-  Explaining strategic issue (non-)emphasis on migration policy in
-  Germany 2015-2021.
-
-- Borucki, Isabelle; Blätte, Andreas. Gone Posts - Technological,
-  Methodological, and Ethical Challenges of Monitoring Political
-  Parties’ Disappearing Posts.
-
-- Fuhse, Jan; Borucki, Isabelle. Dirty Talks - negative campaigning on
-  Facebook.
-
-- Klinger, Ulrike; Borucki, Isabelle; Gruber, Johannes. Fragmentation in
-  your timeline. How Facebook users experience negativity on their
-  sites.
-
-- Borucki, Isabelle; Dommett, Katharine; Fitzpatrick, Jasmin; Greffet,
-  Fabienne. The Digital Zeitgeist.

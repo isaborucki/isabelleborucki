@@ -146,6 +146,27 @@ Regierungskommunikation und digitale Methoden.
 - Borucki, Isabelle (2020). Häufig gestellte Fragen zur
   US-Präsidentschaftswahl 2020. Bundeszentrale für politische Bildung.
 
+## Working Papers 
+
+- Blätte, Andreas; Borucki, Isabelle; Rakers, Julia; Schüle, Dennis.
+  Heterogeneous voter preferences and fame avoidance behavior.
+  Explaining strategic issue (non-)emphasis on migration policy in
+  Germany 2015-2021.
+
+- Borucki, Isabelle; Blätte, Andreas. Gone Posts - Technological,
+  Methodological, and Ethical Challenges of Monitoring Political
+  Parties’ Disappearing Posts.
+
+- Fuhse, Jan; Borucki, Isabelle. Dirty Talks - negative campaigning on
+  Facebook.
+
+- Klinger, Ulrike; Borucki, Isabelle; Gruber, Johannes. Fragmentation in
+  your timeline. How Facebook users experience negativity on their
+  sites.
+
+- Borucki, Isabelle; Dommett, Katharine; Fitzpatrick, Jasmin; Greffet,
+  Fabienne. The Digital Zeitgeist.
+
 # Drittmittel, Projekte und Forschungsverbünde
 
 | Projekt / Kontext | Rolle | Förderung / Zeitraum |
@@ -264,24 +285,7 @@ soziale Netzwerkanalyse.
 
 # Lehre
 
-Insgesamt über 58 Lehrveranstaltungen in BA- und MA-Studiengängen sowie
-in der Lehramtsausbildung. Inhaltliche Schwerpunkte sind politische
-Kommunikationsforschung, vergleichende Parteien- und
-Regierungsforschung, politische Soziologie, westliche System- und
-Regierungslehre, Partizipationsforschung, Forschungsdesign und soziale
-Netzwerkanalyse.
-
-Schwerpunkte:
-
-- Politische Kommunikation
-- Einführung in die Politikwissenschaft
-- Qualitative Methoden / Interviewforschung
-- Social Network Analysis
-- Politische Partizipation
-- Digitale Methoden / Master-Ringvorlesung
-- Gleichstellungspolitik
-- Seminare und Projektformate zu digitaler Demokratie, Parteien und
-  Kampagnen
+Insgesamt über 58 Lehrveranstaltungen in BA- und MA-Studiengängen sowie in der Lehramtsausbildung, zu politischer Kommunikation, vergleichender Parteien- und Regierungsforschung, politischer Soziologie, Partizipationsforschung, Forschungsdesign, Methodenausbildung und sozialer Netzwerkanalyse.
 
 # Outreach, Transfer und öffentliche Wissenschaft
 
@@ -337,25 +341,3 @@ Schwerpunkte:
 - Bookmaking-/Autorenworkshops zu *Internet und Staat*,
   *Demokratietheorie in der Frühdigitalisierung* und
   Digital-Gesellschaft-Abschlussbänden.
-
-
-## Working Papers 
-
-- Blätte, Andreas; Borucki, Isabelle; Rakers, Julia; Schüle, Dennis.
-  Heterogeneous voter preferences and fame avoidance behavior.
-  Explaining strategic issue (non-)emphasis on migration policy in
-  Germany 2015-2021.
-
-- Borucki, Isabelle; Blätte, Andreas. Gone Posts - Technological,
-  Methodological, and Ethical Challenges of Monitoring Political
-  Parties’ Disappearing Posts.
-
-- Fuhse, Jan; Borucki, Isabelle. Dirty Talks - negative campaigning on
-  Facebook.
-
-- Klinger, Ulrike; Borucki, Isabelle; Gruber, Johannes. Fragmentation in
-  your timeline. How Facebook users experience negativity on their
-  sites.
-
-- Borucki, Isabelle; Dommett, Katharine; Fitzpatrick, Jasmin; Greffet,
-  Fabienne. The Digital Zeitgeist.
