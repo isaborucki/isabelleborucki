@@ -17,7 +17,7 @@ A responsive, buildless personal academic website prepared for `isaborucki/isabe
 - `styles.css`: visual design and responsive layout.
 - `app.js`: accessible project filters, publication search, year filter, and show-all control.
 - `cv.html` / `cv-en.html`: academic CV in German and English, rendered from the committed `CV_Borucki.qmd` / `CV_Borucki_en.qmd`; regenerate with `quarto render CV_Borucki.qmd --to html`, rename the output to `cv.html`, and keep the `CV_Borucki_files/` libs directory.
-- `portrait.jpg`: portrait recovered from the owner's archived website. Credit: Bea Roth Photography. Photographer credit is retained on the site; no new license is asserted.
+- `portrait.jpg`: portrait photo. Credit: Bea Roth Photography. Photographer credit is retained on the site; no new license is asserted.
 
 Profile text is currently in `index.html`. Some descriptive fields in `content.json` are retained as a portable content record; changing those fields does not replace the HTML biography.
 
