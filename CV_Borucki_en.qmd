@@ -1,0 +1,288 @@
+---
+title: "Prof. Dr. Isabelle Borucki"
+subtitle: "Academic CV"
+author: "Isabelle Borucki"
+date: "16. Juli 2026"
+lang: en
+format:
+  html:
+    toc: true
+    toc-depth: 2
+    css: cv.css
+    include-before-body: cv-header.html
+---
+
+# Profile
+
+Prof. Dr. Isabelle Borucki is Professor of Political Methodology and Democracy in Digital Transformation at Philipps-University Marburg and a core professor at the Marburg Center for Digital Culture and Infrastructure (MCDCI). Her research combines party and organisational research, political communication, democracy research, digital methods, and the analysis of the digital transformation of political decision-making.
+
+**Current position:** Professor (W2), Institute of Political Science, Philipps-University Marburg  
+**ORCID:** 0000-0003-2076-4975  
+**Research areas:** digital democracy; parties and political organisations; political communication; digital methods; campaign and participation research; democracy monitoring.
+
+# Academic career
+
+| Period | Position |
+|----|----|
+| since 2022 | Professor of Political Methodology and Democracy in Digital Transformation (W2), Philipps-University Marburg; core professorship at MCDCI |
+| 2021-2022 | Interim professor, Chair of the Political System of the Federal Republic of Germany, University of Siegen |
+| 2018-2022 | Junior research group leader, DIPART - Digital Party Research, NRW School of Governance, University of Duisburg-Essen |
+| 2021 | Habilitation in Political Science, University of Duisburg-Essen; venia legendi in Political Science; habilitation thesis: *Parteiendemokratie im digitalen Zeitalter: Kommunikation - Partizipation - Organisation* |
+| 2014-2018 | Tenure-track academic councilor, University of Trier, Chair of Western Government: The Political System of Germany |
+| 2012-2013 | Research associate, University of Trier, Chair of Western Government: The Political System of Germany |
+| 2009-2012 | Research associate, CRC 600 *Foreignness and Poverty*, University of Trier; sub-project on the representation of poverty by political parties |
+| 2013 | Dr. phil., Political Science, University of Trier; dissertation: *Regieren mit Medien. Auswirkungen der Medialisierung auf die Regierungskommunikation der Bundesregierung 1982-2010*; magna cum laude |
+| 2008 | M.A., Political Science, Sociology and Philosophy, Julius-Maximilians-University of Würzburg |
+| 2008-2009 | Lecturer, Julius-Maximilians-University of Würzburg |
+
+# Publication profile
+
+16 journal articles, 1 monograph, 6 edited volumes, 26 book chapters, approx. 30 conference papers, 4 preregistrations and 2 datasets.
+
+Research focuses on digital democracy, party change, political communication, digital campaign regulation, e-voting, government communication and digital methods.
+
+## Selected publications
+
+- George, Marlon-Benedikt; Borcherding, Jan; Borucki, Isabelle (2026).
+  Was ist Datenpolitik? Eine systematische Literaturrecherche.
+  *Zeitschrift für Politikwissenschaft*.
+  https://doi.org/10.1007/s41358-026-00453-0
+- Borucki, Isabelle Roth; Bon, Esmeralda (2026). Digital election
+  campaigns and the AI revolution. In Niklas Bolin & Magnus Hagevi
+  (Hrsg.), *A Research Agenda for Political Parties* (S. 72-88). Edward
+  Elgar Publishing. https://doi.org/10.4337/9781035326303.00011
+- Borucki, Isabelle; von Schuckmann, Arno; Richter, Philipp (2025). Das
+  Parteiensystem Nordrhein-Westfalens: Nach wie vor ein Reallabor für
+  den Bund? In K.-R. Korte, P. Richter & A. von Schuckmann (Hrsg.),
+  *Regionale Vielfalt?* (S. 329-354). Springer VS.
+  https://doi.org/10.1007/978-3-658-46156-0_15
+- Ziegler, Stine; Borucki, Isabelle; Weissenbach, Kristina (2024/2025).
+  The digital transformation of party membership: How party members
+  perceive online participation and adapt to it under pandemic
+  circumstances. *Party Politics*, 31(2), 251-264.
+  https://doi.org/10.1177/13540688241306726
+- Borucki, Isabelle; Kettemann, Matthias C. (2024). Better safe than
+  sorry? Digital campaigning governance in Germany. *Policy Studies*,
+  45(5), 750-772. https://doi.org/10.1080/01442872.2024.2311167
+- Borucki, Isabelle (2024). Testing the Toolbox: European Political
+  Parties Embrace Digital Transformation in Election Campaigning. *ICA
+  Political Communication Report*.
+  https://politicalcommunication.org/article/testing-the-toolbox/
+- von Nostitz, Felix-Christopher; Borucki, Isabelle; Barberà, Oscar
+  (2024). Editorial: Digital Policies, Rules and Practice on Political
+  Organisations and Their Digital Ecosystem. *Frontiers in Political
+  Science*, 6. https://doi.org/10.3389/fpos.2024.1360136
+- Borucki, Isabelle; Hartleb, Florian (2023). Debating E-voting
+  throughout Europe: constitutional structures, parties’ concepts and
+  Europeans’ perceptions. *Frontiers in Political Science*, 5.
+- Borucki, Isabelle (2023). Digitale Methoden in der
+  Politikwissenschaft: Auf dem Weg in virtuelle Welten? *Easy Social
+  Sciences*, 69, 11-17. https://doi.org/10.15464/easy.2023.08
+- Borucki, Isabelle (2023). Die Entzauberung des Digitalen: Wie Parteien
+  die digitale Transformation (üb)erleben und ihre Basis erreichen. In
+  K.-R. Korte, P. Richter & A. von Schuckmann (Hrsg.), *Regieren in der
+  Transformationsgesellschaft* (S. 215-221). Springer VS.
+  https://doi.org/10.1007/978-3-658-41285-2_24
+- Bloquet, Claire; Borucki, Isabelle; Höhne, Benjamin (2022).
+  Digitalization in Candidate Selection. Support and Resistance within
+  established Political Parties in Germany. *Frontiers in Political
+  Science*, 4.
+- Borucki, Isabelle (2022). Methoden in der Regierungsforschung. In
+  K.-R. Korte & M. Florack (Hrsg.), *Handbuch Regierungsforschung* (S.
+  37-53). Springer VS.
+- Borucki, Isabelle; Fitzpatrick, Jasmin (2021). Tactical Web Use in
+  Bumpy Times - A Comparison of Conservative Parties’ Digital Presence.
+  In O. Barbera, G. Sandri, P. Correa & J. Rodriguez-Teruel (Hrsg.),
+  *Digital Parties*. Springer.
+- Borucki, Isabelle; Klinger, Ulrike (2021). Germany: Between
+  Best-Practice and Patchwork. In D. Lilleker et al. (Hrsg.), *Political
+  Communication and Covid-19*. Routledge.
+- Borucki, Isabelle; Masch, Lena; Jakobs, Simon (2021). Grundsätzlich
+  bereit, aber doch nicht dabei - Eine Analyse der
+  Mitarbeitsbereitschaft in Parteien anhand des Civic Voluntarism
+  Models. *Zeitschrift für Politikwissenschaft*, 31, 25-56.
+- Michels, Dennis; Borucki, Isabelle (2020). Die digitale
+  Organisationsreform der SPD 2017-2019: Jung, weiblich und digital?
+  *Politische Vierteljahresschrift*.
+- Oswald, Michael T.; Borucki, Isabelle (2020). *Demokratietheorie im
+  Zeitalter der Frühdigitalisierung*. Springer VS.
+- Borucki, Isabelle; Schünemann, Wolf J. (2019). *Internet und Staat*.
+  Nomos.
+- Borucki, Isabelle (2019). Politische Parteien zwischen Sein oder nicht
+  Sein? Digitale Transformation als Organisationsumbruch politischer
+  Parteien. In J. Hofmann et al. (Hrsg.), *Politik in der digitalen
+  Gesellschaft*. transcript.
+- Borucki, Isabelle (2014). *Regieren mit Medien. Auswirkungen der
+  Medialisierung auf die Regierungskommunikation der Bundesregierung von
+  1982-2010*. Budrich.
+
+## Transfer and short publications
+
+- Bieber, Christoph; Borucki, Isabelle; Ruttloff, Daniel; Weissenbach,
+  Kristina; Ziegler, Stine (2022). Digital, divers, dynamisch. *Aus
+  Politik und Zeitgeschichte*, bpb.de.
+- Borucki, Isabelle; Ruttloff, Daniel (2021). Wahlkampfthema
+  Digitalisierung: Was fordern Parteien zur Bundestagswahl?
+  Bundeszentrale für politische Bildung.
+- Borucki, Isabelle (2021). Wie verändert die Pandemie Wahlen und
+  Entscheidungsprozesse in Parteien? *Demokratie im Ausnahmezustand*,
+  Friedrich-Ebert-Stiftung.
+- Borucki, Isabelle; Michels, Dennis; Ziegler, Stine (2020).
+  Parteiarbeit jenseits der Kaffeepause. Die digitale Mitmachpartei als
+  digitales Substitut. *regierungsforschung.de*.
+- Borucki, Isabelle (2020). Häufig gestellte Fragen zur
+  US-Präsidentschaftswahl 2020. Bundeszentrale für politische Bildung.
+
+# Third-party funding, projects and research networks
+
+| Project / context | Role | Funding / period |
+|---|---|---|
+| DIPART - Digitale Parteienforschung: Parteien im digitalen Wandel | Lead; proposal written with Christoph Bieber and Kristina Weissenbach | 810.000 EUR; 2018-2022; MKW NRW / Universität Duisburg-Essen |
+| Hessen-Monitor | Spokesperson; design, fielding and dissemination of a representative population survey on democracy, attitudes, polarisation and deprivation in Hessen | 200.000 EUR Pilot phase 2025-2027; public results and transfer formats from 2026 |
+| DemoReg WP 2.1 Ungleichheitserfahrungen und Ausschlusseffekte | Work package lead in the joint project Democratic Regression, funded by HMWK | 200.000 EUR |
+| COST Action RELINK2 - Regaining linkage? Digital technologies improving civic engagement, political organisations and democracy | Working group lead since 2025 | 2024-2028; COST Action CA23114 |
+| Doing DDI - Der Policy-Prozess zur Einrichtung des deutschen Dateninstituts | Leitung | ZEVEDI Ad-hoc-Projekt; 80.000 EUR; 2024-2025 |
+| SOKAMO - Social Media Kampagnen Monitor | Leitung | Reset.tech; 80.000 EUR; 2021 |
+| Internationale Lehre / englischsprachige Lehre | together with Julia Schulte-Cloos | Internationalisierungsfonds Philipps-Universität Marburg; 19.820 EUR; 2023-2026 |
+| Global Young Faculty VI | Member; WG <em>Uncertainty Now!</em> | MERCUR Research Center; 2019-2021 |
+| CAIS-Workshop <em>Digitalisierung und Demokratie(theorie)</em> | co-organised with Michael T. Oswald and Jürgen Neyer | 10.649 EUR; 2019 |
+| DVPW-Thementagung <em>Wie relevant ist die Politikwissenschaft?</em> | co-organised | 5.000 EUR; 2019 |
+| Autorenworkshop <em>Internet und Staat</em> | co-organised with Wolf J. Schünemann | Fritz Thyssen Stiftung; 6.000 EUR; 2018 |
+
+
+# Committees, roles and service to the profession
+
+## Editorial and advisory roles
+
+- Editor, *European Journal of Political Research*, together with Alessandro Nai, Airo Hiro, Emilie van Haute, Caterina Froio, Robert Huber, Julia Schulte-Cloos and Markus Wagner, 2025-2030.
+- Associate Editor, *Political Research Exchange*, 2018-2023.
+- Member of the academic advisory board of the series *Politik in der
+  digitalen Gesellschaft*, transcript, since 2021.
+- Member of the Pollux-FID academic advisory board since 2022.
+- Member of the academic advisory board of the project *Erfolgsfaktoren
+  lokaler E-Partizipation*, seit 2024.
+- Member of the programme committee of the Center for Advanced Internet Studies (CAIS), Bochum, since 2018.
+- Founding member of the Digital Parties and Politics Network.
+- Member of the Online Participation strategy network since 2019.
+
+## Professional associations, reviews and the science system
+
+- Convenor of the ECPR Standing Group Internet and Politics, 2016-2024.
+- Spokesperson of the DVPW working group Politics and Communication until 2026; member of, among others, DVPW, ECPR, APSA, DGfP, DGPuK, DGNet, MEDem,
+  NaPoKo.
+- Chair of the DGfP book prize committee 2024.
+- Jury member for the prize of the DGS section Social Network Analysis 2021 and 2024.
+- Reviewer for funding proposals, incl. FNRS - Fonds de la recherche scientifique, Belgium, and dtec.bw / SPARTA.
+- Expert witness in case 2 BvF 2/18 before the Federal Constitutional Court.
+- Expert witness in the Bundestag Interior Committee hearing on the reform of the Political Parties Act.
+- Reviews incl. for *Party Politics*, *Journal of Elections, Public
+  Opinion and Parties*, *Frontiers in Political Science*, *Swiss
+  Political Science Review*, *Policy Studies*, *Media and
+  Communication*, *Acta Politica*, *Electoral Studies*, *Internet Policy
+  Review*, *Internet Histories*, *International Journal of Strategic
+  Communication*, *Journal of Science Communication*, *Politische
+  Vierteljahresschrift*, *Zeitschrift für Vergleichende
+  Politikwissenschaft*, *Zeitschrift für Politikwissenschaft* und
+  *Zeitschrift für Politikberatung*.
+
+## Academic self-governance
+
+- Since 2025: head of the Institute of Political Science, Philipps-University Marburg.
+- Since 2023: deputy managing director, Institute of Political Science, Philipps-University Marburg.
+- Since 2023: professorial member of the Faculty Council FB03, Philipps-University Marburg.
+- Since 2022: member of the FB03 examination committee, Philipps-University Marburg.
+- 2024: external professorial member of an appointment committee, Professorship of Digitalisation and Politics, University of Hildesheim.
+- 2019-2020: member of habilitation committees, University of Duisburg-Essen.
+- 2017-2018: member of the Senate research commission, University of Trier.
+- 2014-2018: selection committee for the Deutschlandstipendium, University of Trier.
+- 2013-2018: BAföG officer for Political Science, University of Trier.
+- 2013-2014 and 2017: member of appointment committees at the University of Trier.
+- 2014: DAAD selection committee for annual scholarships, Great Britain and Scandinavia, University of Trier.
+
+# Supervision of doctoral and final theses
+
+## Doctoral theses and early-career researchers
+
+- Dr. Dennis Michels, completed: *Digital Change in the SPD*, supervision April 2018-January 2021.
+- Stine Ziegler, M.A., ongoing: digital transformation of parties and party membership.
+- Yannick Diehl, B.A., ongoing: fast-track doctoral researcher at FB03; co-supervision with Içek Ajzen and Eldad Davidov.
+- Daniel Moosdorf, M.A., ongoing: political knowledge research / pension systems; second review with Bettina Westle.
+- Joshua Helmer, M.A., ongoing: party systems under pressure and new cleavages; co-supervision with Simon Franzmann and Thorsten Thiel.
+
+
+## Final theses and project studies
+
+| Format | Number | Notes |
+|----|---:|----|
+| Bachelor theses | 64 | supervised at the Universities of Trier, Duisburg-Essen, Siegen and Marburg |
+| Master's / Magister theses | 32 | supervised at the Universities of Trier, Duisburg-Essen, Siegen and Marburg |
+| Project studies / group work | over 5 | incl. UPARt, CDU/right-wing populism, gender-equality paradox and civil disobedience / Last Generation |
+
+Figures include first and second supervisions/reviews.
+
+Teaching and supervision focus: political communication research, comparative party and government research, political sociology, participation research, research design, methods training and social network analysis.
+
+# Teaching
+
+Over 58 courses in BA and MA programmes and teacher education, covering political communication, comparative party and government research, political sociology, participation research, research design, methods training and social network analysis.
+
+# Outreach, transfer and public engagement
+
+- Hessen-Monitor: spokesperson role, project communication, website/press materials, press conference, public presentation of results, Schader Foundation transfer formats and planned dissemination workshops.
+- Regular media appearances and expert contributions on TV, radio, print and online, incl. Phoenix, ZDF, WDR, ARD, HR, Deutschlandfunk, Süddeutsche Zeitung, FAZ, Financial Times, WAZ/NRZ, Rheinische Post, Oberhessische Presse and podcasts.
+- Contributions for the Federal Agency for Civic Education (bpb), incl. digitalisation in the Bundestag election campaign and US presidential elections.
+- Transfer publications and debate contributions in
+  *regierungsforschung.de*, *Politikum*, Friedrich-Ebert-Stiftung, *Das
+  Parlament* and other non-academic formats.
+- Organisation and running of workshops, panels and conferences, incl.
+  *Die digitalisierte Demokratie*, *Cyber Parties in Digital
+  Transformation*, DIPART-Auftakt- und Abschlussformate,
+  Digital-Gesellschaft-Workshops, ECPR-/DVPW-Kontexte.
+- Scientific advice and networking in digitalisation, democracy, party and participation contexts.
+
+# Selected conference and workshop activities
+
+- Current talks and panel contributions 2026: 
+  - Panel *Democratic threats in local contexts*, conference *Democratic Resilience in Europe – From Research to Practice*, representation of the State of Hessen at the European Union, Brussels (25.06.2026); 
+  - *Borucki, Stecker & Stockmar: (Un-)Demokratische Zustände in Hessen*,
+  DVPW three-country conference, panel *Country monitors and democracy research*, Friedrichshafen (19.06.2026); 
+  - *Data policy as an emerging policy field in the Bundestag election campaign*, DVPW three-country conference (2026);
+  - *Authoritarian tendencies in digital transformation: tradwives, recursive narratives and platform logics*, DemoReg expert workshop on contemporary diagnoses, Marburg (03/2026).
+- Current talks, panels and transfer formats 2025: 
+  - Evening panel *Between claim and reality: how diverse is democracy in our digitalised society?*, Digital Democracy Day, Berlin (06.11.2025); 
+  - *AI – a danger for democracy?*, Agaplesion Heimathaus Darmstadt-Bessungen (04.11.2025); 
+  - Laudation for the book prize of the Foundation for Science and Democracy / German Political Science Association, Freiburg (21.06.2025); 
+  - *Research data management in the social sciences* (2025); 
+  - *Two weeks before the election. How is communication done? Political communication, campaigning and emotions*, online series on the 2025 Bundestag election campaign, Evangelische Akademie Loccum (12.02.2025);
+- Recent research talks: 
+  - *Gone Posts - Technological, Methodological, and Ethical Challenges of Monitoring Political Parties’ Disappearing Posts*, Workshop *Navigating the Evolving Landscape of Social Media Research*, University of the Bundeswehr Munich (04.-07.06.2024, with Andreas Blätte);
+  - *Heterogeneous voter preferences and fame avoidance behavior. Explaining strategic issue (non-)emphasis on migration policy in Germany 2015-2021*, ECPR Joint Sessions (2023, with Andreas Blätte, Julia Rakers and Dennis Schüle).
+- ECPR General Conference and Joint Sessions, multiple times since 2013; roles as presenter, panel/section chair and convenor.
+- DVPW congresses, DVPW theme conferences and working groups, incl. party research, politics and communication, methods.
+- APSA / PolNet, IPSA, EUSN, DGNet, Weizenbaum Conference.
+- International DIPART workshop *Cyber Parties in Digital
+  Transformation*, 2019.
+- Kick-off workshop *Network parties in a networked world?*, DIPART, 2018.
+- Bookmaking/author workshops on *Internet and the State*, *Democracy Theory in the Early Digital Age* and digital society closing volumes.
+
+
+## Working papers 
+
+- Blätte, Andreas; Borucki, Isabelle; Rakers, Julia; Schüle, Dennis.
+  Heterogeneous voter preferences and fame avoidance behavior.
+  Explaining strategic issue (non-)emphasis on migration policy in
+  Germany 2015-2021.
+
+- Borucki, Isabelle; Blätte, Andreas. Gone Posts - Technological,
+  Methodological, and Ethical Challenges of Monitoring Political
+  Parties’ Disappearing Posts.
+
+- Fuhse, Jan; Borucki, Isabelle. Dirty Talks - negative campaigning on
+  Facebook.
+
+- Klinger, Ulrike; Borucki, Isabelle; Gruber, Johannes. Fragmentation in
+  your timeline. How Facebook users experience negativity on their
+  sites.
+
+- Borucki, Isabelle; Dommett, Katharine; Fitzpatrick, Jasmin; Greffet,
+  Fabienne. The Digital Zeitgeist.

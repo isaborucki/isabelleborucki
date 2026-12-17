@@ -24,7 +24,8 @@ jobs:
       - name: Collect public files
         run: |
           mkdir public
-          cp index.html styles.css app.js content.json portrait.jpg cv.html cv.css .nojekyll public/
+          cp index.html styles.css app.js content.json portrait.jpg cv.html cv-en.html cv.css .nojekyll public/
+          cp -R CV_Borucki_en_files public/
           cp -R CV_Borucki_files public/
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
