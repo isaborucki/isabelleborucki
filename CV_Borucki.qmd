@@ -6,8 +6,7 @@ date: "16. Juli 2026"
 lang: de
 format:
   html:
-    toc: true
-    toc-depth: 2
+    toc: false
     css: cv.css
     include-before-body: cv-header.html
 ---
@@ -285,7 +284,7 @@ soziale Netzwerkanalyse.
 
 # Lehre
 
-Insgesamt über 58 Lehrveranstaltungen in BA- und MA-Studiengängen sowie in der Lehramtsausbildung, zu politischer Kommunikation, vergleichender Parteien- und Regierungsforschung, politischer Soziologie, Partizipationsforschung, Forschungsdesign, Methodenausbildung und sozialer Netzwerkanalyse.
+[Lehre](https://www.uni-marburg.de/de/fb03/politikwissenschaft/fachgebiete/politikwissenschaftliche-methoden-demokratie-im-digitalen-wandel/lehre)
 
 # Outreach, Transfer und öffentliche Wissenschaft
 

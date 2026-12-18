@@ -6,8 +6,7 @@ date: "16. Juli 2026"
 lang: en
 format:
   html:
-    toc: true
-    toc-depth: 2
+    toc: false
     css: cv.css
     include-before-body: cv-header.html
 ---
@@ -220,7 +219,7 @@ Prof. Dr. Isabelle Borucki is Professor of Political Methodology and Democracy i
 
 # Teaching
 
-Over 58 courses in BA and MA programmes and teacher education, covering political communication, comparative party and government research, political sociology, participation research, research design, methods training and social network analysis.
+[Teaching](https://www.uni-marburg.de/de/fb03/politikwissenschaft/fachgebiete/politikwissenschaftliche-methoden-demokratie-im-digitalen-wandel/lehre)
 
 # Outreach, transfer and public engagement
 
